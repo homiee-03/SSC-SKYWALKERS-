@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Sign up for SSC SKYWalkers." />
+    <title>Signup | SSC SKYWalkers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <div class="auth-wrapper">
+      <div class="auth-card">
+        <h2>Create Your Account</h2>
+        <p>Start your SSC SKYWalkers prep journey today.</p>
+        <div class="role-toggle">
+          <button class="active" data-role="student">Student</button>
+          <button data-role="admin">Admin</button>
+        </div>
+        <form class="auth-form">
+          <input type="hidden" id="selected-role" value="student" />
+          <div class="form-group">
+            <label for="signup-name">Full Name</label>
+            <input type="text" id="signup-name" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label for="signup-email">Email</label>
+            <input type="email" id="signup-email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="signup-password">Password</label>
+            <input type="password" id="signup-password" placeholder="Minimum 6 characters" required />
+          </div>
+          <button class="btn btn-primary" type="submit">Create Account</button>
+          <!-- TODO: Integrate signup API -->
+        </form>
+        <div class="auth-links">
+          <a href="login.html">Already have an account?</a>
+        </div>
+      </div>
+    </div>
+    <script src="../js/auth.js"></script>
+  </body>
+</html>

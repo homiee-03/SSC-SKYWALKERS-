@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Student dashboard for SSC SKYWalkers." />
+    <title>Student Dashboard | SSC SKYWalkers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <div class="sidebar-layout">
+      <aside class="sidebar">
+        <h3>SSC SKYWalkers</h3>
+        <a href="../index.html">Home</a>
+        <a href="#">Enrolled Courses</a>
+        <a href="#">Practice Tests</a>
+        <a href="#">Analytics</a>
+        <a href="#">Profile Settings</a>
+      </aside>
+      <main class="dashboard-content">
+        <h1>Welcome back, Aarti 👋</h1>
+        <p class="section-title">Here is your latest learning snapshot.</p>
+
+        <section class="dashboard-cards">
+          <div class="card">
+            <h3>Enrolled Courses</h3>
+            <p>SSC CGL, SSC CHSL</p>
+          </div>
+          <div class="card">
+            <h3>Attempted Tests</h3>
+            <p>12 tests completed this month</p>
+          </div>
+          <div class="card">
+            <h3>Average Score</h3>
+            <p>78% accuracy</p>
+          </div>
+          <div class="card">
+            <h3>Daily Practice</h3>
+            <p>15 questions remaining today</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-title">
+            <h2>Score Analytics</h2>
+            <p>Charts UI placeholder (backend charts coming soon).</p>
+          </div>
+          <div class="cards-grid">
+            <div class="table-card">
+              <h3>Accuracy Trend</h3>
+              <p>Graph placeholder</p>
+            </div>
+            <div class="table-card">
+              <h3>Time Management</h3>
+              <p>Graph placeholder</p>
+            </div>
+            <div class="table-card">
+              <h3>Topic Strength</h3>
+              <p>Graph placeholder</p>
+            </div>
+          </div>
+          <!-- TODO: Integrate analytics charts from backend -->
+        </section>
+
+        <section class="section">
+          <div class="section-title">
+            <h2>Daily Practice</h2>
+            <p>Boost your consistency with daily questions.</p>
+          </div>
+          <div class="table-card">
+            <p>15 mixed aptitude questions awaiting.</p>
+            <a class="btn btn-primary" href="../quiz/index.html">Start Practice</a>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
