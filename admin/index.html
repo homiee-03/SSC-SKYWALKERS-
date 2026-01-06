@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SSC SKYWalkers admin panel UI." />
+    <title>Admin Panel | SSC SKYWalkers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <div class="sidebar-layout">
+      <aside class="sidebar">
+        <h3>SSC SKYWalkers Admin</h3>
+        <a href="../index.html">Home</a>
+        <a href="#">Dashboard</a>
+        <a href="#">Courses</a>
+        <a href="#">Tests</a>
+        <a href="#">Students</a>
+        <a href="#">Results</a>
+      </aside>
+      <main class="dashboard-content">
+        <h1>Admin Overview</h1>
+        <p class="section-title">Quick insights for the SSC SKYWalkers team.</p>
+
+        <section class="dashboard-cards">
+          <div class="card">
+            <h3>Total Students</h3>
+            <p>50,000+</p>
+          </div>
+          <div class="card">
+            <h3>Active Courses</h3>
+            <p>12 programs</p>
+          </div>
+          <div class="card">
+            <h3>Mock Tests</h3>
+            <p>520 uploaded</p>
+          </div>
+          <div class="card">
+            <h3>Pass Percentage</h3>
+            <p>95%</p>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-title">
+            <h2>Manage Courses</h2>
+            <p>Add, edit, or update course details.</p>
+          </div>
+          <div class="table-card">
+            <table class="admin-table">
+              <thead>
+                <tr>
+                  <th>Course</th>
+                  <th>Status</th>
+                  <th>Students</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>SSC CGL Premium</td>
+                  <td>Live</td>
+                  <td>18,450</td>
+                  <td><button class="btn btn-outline">Edit</button></td>
+                </tr>
+                <tr>
+                  <td>SSC CHSL Sprint</td>
+                  <td>Live</td>
+                  <td>12,900</td>
+                  <td><button class="btn btn-outline">Edit</button></td>
+                </tr>
+                <tr>
+                  <td>SSC GD Essentials</td>
+                  <td>Draft</td>
+                  <td>4,820</td>
+                  <td><button class="btn btn-outline">Edit</button></td>
+                </tr>
+              </tbody>
+            </table>
+            <!-- TODO: Connect course management to backend -->
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-title">
+            <h2>Analytics Snapshot</h2>
+            <p>Admin analytics cards (backend charts coming soon).</p>
+          </div>
+          <div class="dashboard-cards">
+            <div class="card">
+              <h3>Revenue</h3>
+              <p>₹12.4L this month</p>
+            </div>
+            <div class="card">
+              <h3>Test Completion</h3>
+              <p>78% completion rate</p>
+            </div>
+            <div class="card">
+              <h3>Support Tickets</h3>
+              <p>32 open</p>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
