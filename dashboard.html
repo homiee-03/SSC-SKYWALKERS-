@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SSC SKYWalkers student dashboard." />
+    <title>Dashboard | SSC SKYWalkers</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-page="dashboard">
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <span>SSC</span> SKYWalkers
+        </div>
+        <nav class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="index.html#courses">Courses</a>
+          <a href="index.html#tests">Free Tests</a>
+          <a href="index.html#features">Features</a>
+        </nav>
+        <div class="nav-cta">
+          <a class="btn btn-outline hidden" href="dashboard.html" data-auth="user">Dashboard</a>
+          <a class="btn btn-primary hidden" href="#" data-auth="user" data-logout>Logout</a>
+          <a class="btn btn-outline" href="auth/login.html" data-auth="guest">Login</a>
+          <a class="btn btn-primary" href="auth/signup.html" data-auth="guest">Signup</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="dashboard-hero">
+          <h1>Welcome to your Dashboard</h1>
+          <p>
+            Logged in as <strong id="dashboard-email">loading...</strong>
+          </p>
+          <p>Track your courses, tests, and performance insights here.</p>
+        </div>
+
+        <div class="dashboard-cards">
+          <div class="card">
+            <h3>Enrolled Courses</h3>
+            <p>SSC CGL, SSC CHSL</p>
+          </div>
+          <div class="card">
+            <h3>Attempted Tests</h3>
+            <p>12 tests completed this month</p>
+          </div>
+          <div class="card">
+            <h3>Average Score</h3>
+            <p>78% accuracy</p>
+          </div>
+          <div class="card">
+            <h3>Daily Practice</h3>
+            <p>15 questions remaining today</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-auth-compat.js"></script>
+    <script src="js/firebase-auth.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
